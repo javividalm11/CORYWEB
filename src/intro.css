@@ -1,0 +1,22 @@
+/* Isolated source design first; the established Cory journey follows it. */
+html{scroll-behavior:auto;scrollbar-gutter:stable}
+/* Avoid backdrop readbacks across the fixed animated stage. These opaque
+   navy panels retain their appearance without repainting the scene behind. */
+#ui .counter,#ui .quick-tools,#ui .level-nav,#ui .chapter-card,#ui .fin,#ui .tag span{-webkit-backdrop-filter:none;backdrop-filter:none}
+#stage{isolation:isolate;contain:paint}
+#stage .layer{will-change:auto}
+#ui .fx{filter:none}
+html:has(dialog[open]){overflow:hidden}
+dialog,.content-site{overscroll-behavior:contain}
+.content-site{scroll-behavior:auto;overflow-anchor:none}
+#site-dialog .panel-close{z-index:20}
+/* Keep modal content in a separate opaque paint layer above the animated page. */
+dialog::backdrop{backdrop-filter:none;background:rgba(7,19,37,.82)}
+#site-dialog{position:fixed;inset:0;margin:auto;width:min(1280px,94vw);height:86svh;max-height:90svh;background:#f5f4f8;isolation:isolate;transform:none;filter:none;animation:none;overflow:hidden}
+#site-dialog .content-site{position:relative;height:100%;width:100%;overflow-y:auto;background:#f5f4f8;isolation:isolate;contain:paint;transform:none;filter:none}
+#site-dialog .content-site .reveal{opacity:1;transform:none;transition:none;animation:none}
+#skyline-intro{position:relative;height:440svh;z-index:10;background:#6372c8}
+#skyline-frame{position:sticky;top:0;display:block;width:100%;height:100svh;border:0;background:#6372c8}
+body.in-skyline #ui{visibility:hidden;pointer-events:none}
+body.in-skyline .guide{z-index:50}
+@media(prefers-reduced-motion:reduce){#skyline-intro{height:220svh}}

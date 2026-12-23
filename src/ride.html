@@ -1,0 +1,46 @@
+<a class="skip" href="#" data-panel="about">Skip the visual tour and meet Cory</a>
+<div id="stage" aria-hidden="true">
+ <div class="layer" data-k="0"><img src="assets/ride/scene-0.webp" alt="" fetchpriority="high"></div>
+ <div class="layer" data-k="1"><img src="assets/ride/scene-1.webp" alt=""></div>
+ <div class="layer" data-k="2"><img src="assets/ride/scene-2.webp" alt=""></div>
+ <div class="layer" data-k="3"><img src="assets/ride/scene-3.webp" alt=""></div>
+ <div class="layer" data-k="4"><img src="assets/ride/scene-4.webp" alt=""></div>
+ <div class="layer" data-k="5"><img src="assets/ride/scene-5.webp" alt=""></div>
+ <div class="layer" data-k="6"><img src="assets/ride/scene-6.webp" alt=""></div>
+ <canvas id="flight"></canvas><video id="fallback-video" muted playsinline preload="none"></video><div id="trace"></div><div id="shade"></div>
+</div>
+<main id="ui" aria-label="Close With Cory architectural journey">
+ <div class="util ld"><span>Real estate. Personally connected.</span><div class="ic"><button data-dialog="search-dialog" aria-label="Search properties"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg></button><button id="guide-launcher" aria-label="Open Cory’s automated website guide" aria-expanded="false" aria-controls="guide"><svg viewBox="0 0 20 20"><circle cx="10" cy="6.5" r="3.5"/><path d="M3 18c1-4 4-6 7-6s6 2 7 6"/></svg></button></div></div>
+ <nav class="main ld" aria-label="Main navigation"><a class="brand" href="#" id="home-link"><b><span class="brand-desktop">CLOSE WITH CORY</span><span class="brand-mobile">CORY PRADO</span></b></a><div class="links"><button class="on" data-dialog="search-dialog">Homes</button><button data-panel="services">Buying</button><button data-panel="services">Selling</button><button data-panel="communities">Areas</button><button data-panel="about">Meet Cory</button></div><button class="book" data-dialog="booking-dialog">BOOK A CALL</button><button class="burger" data-dialog="menu-dialog" aria-label="Menu"><i></i><i></i><i></i></button></nav>
+ <div class="hero" id="hero"><div id="heroIn" class="ld"><div class="eyebrow">Central Florida</div><h1 class="h1">YOUR NEXT CHAPTER.</h1><p class="hero-description">Find a home. Plan your move. Get to know Cory.<br>A more personal way to explore Central Florida real estate.</p></div></div>
+ <div class="dots" id="dots" role="group" aria-label="Jump within the architectural tour"><button data-time="0" aria-label="Tour beginning"></button><button class="on" data-time="4" aria-label="Tour interior"></button><button data-time="9.6" aria-label="Tour finale"></button></div>
+ <button class="explore" id="explore" data-dialog="search-dialog">EXPLORE THE HOMES</button>
+ <aside class="rail ld" id="rail" aria-label="Architectural tour progress"><span class="top">02</span><div class="line"></div><i class="dot"></i><div class="lab" id="railLab"></div><div class="stat" id="stat">245 m²<small>CONCEPT INTERIOR</small></div></aside>
+ <div class="journey-dock"><div class="counter ld" id="counter"><div class="sm" id="cSm"></div><div class="big"><span class="bigword" id="cWord">LEVEL</span><div class="num" id="cNum"></div></div><div class="level-controls"><button id="previous-level" type="button">Previous</button><button id="next-level" type="button">Next level</button></div><span class="sr-only" id="level-announcement" aria-live="polite"></span></div><nav class="quick-tools" aria-label="Useful tools"><button data-dialog="search-dialog">Property search</button><button data-dialog="booking-dialog">Request a call</button><button data-open-guide>Website assistant</button><div id="level-progress"></div></nav></div>
+ <nav id="level-nav" class="level-nav" aria-label="Explore each journey level"></nav>
+ <section id="chapter-card" class="chapter-card" aria-labelledby="chapter-title" hidden>
+  <div class="chapter-top"><p id="chapter-kicker"></p><div id="chapter-photo" class="chapter-photo" hidden><img src="assets/cory-original.png" alt="Cory Prado, REALTOR" width="688" height="687"></div></div>
+  <h2 id="chapter-title"></h2><p id="chapter-description"></p><ul id="chapter-points"></ul>
+  <div class="chapter-actions"><button id="chapter-primary" class="chapter-primary"></button><button id="chapter-secondary" class="chapter-secondary"></button></div>
+ </section>
+ <div class="info" id="info"><svg viewBox="0 0 10 14"><path d="M8 1 2 7l6 6"/></svg><span id="infoT">ARCHITECTURAL CONCEPT</span></div>
+ <div class="dashes" id="dashes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="resi" id="resi">AN ILLUSTRATIVE RESIDENCE</div>
+ <div class="tl" id="tl" aria-hidden="true"><div class="ln"></div><i class="tk" style="left:0"></i><i class="tk" style="left:33.333%"></i><i class="tk" style="left:66.666%"></i><i class="tk" style="left:100%"></i><span class="tt" style="left:0">16:00</span><span class="tt" style="left:33.333%">17:30</span><span class="tt" style="left:66.666%">19:00</span><span class="tt" style="left:100%">20:30</span><i class="scrub" id="scrub"></i><span class="now" id="now"></span></div>
+ <div class="tag" data-k="1" data-u=".305" data-v=".70" data-in="2.15" data-out="2.62"><span>PRIVATE ARRIVAL</span><i></i><b></b></div>
+ <div class="tag" data-k="1" data-u=".74" data-v=".66" data-in="2.25" data-out="2.62"><span>GLASS &amp; TIMBER</span><i></i><b></b></div>
+ <div class="tag" data-k="2" data-u=".14" data-v=".62" data-in="3.72" data-out="4.32"><span>FIRESIDE LOUNGE</span><i></i><b></b></div>
+ <div class="tag" data-k="2" data-u=".50" data-v=".62" data-in="3.86" data-out="4.32"><span>A WARM WELCOME</span><i></i><b></b></div>
+ <div class="tag" data-k="2" data-u=".85" data-v=".70" data-in="4.0" data-out="4.32"><span>ROOM TO UNWIND</span><i></i><b></b></div>
+ <div class="tag" data-k="3" data-u=".55" data-v=".42" data-in="5.8" data-out="6.45"><span>32 · CONCEPT RESIDENCE</span><i></i><b></b></div>
+ <div class="tag" data-k="4" data-u=".55" data-v=".40" data-in="7.52" data-out="8.0"><span>GOLDEN-HOUR LIVING</span><i></i><b></b></div>
+ <div class="tag" data-k="5" data-u=".38" data-v=".80" data-in="8.72" data-out="9.02"><span>INFINITY POOL</span><i></i><b></b></div>
+ <div class="tag" data-k="5" data-u=".84" data-v=".62" data-in="8.8" data-out="9.02"><span>OUTDOOR LIVING</span><i></i><b></b></div>
+ <section id="finale" aria-label="Start your next chapter"><div class="fin"><div class="eyebrow fx">Close With Cory</div><h2 class="h1 fx">LET’S FIND<br>YOUR PLACE.</h2><p class="fx">Your plans. Your questions. A time to talk. Cory will personally confirm your call.</p><div class="final-actions fx"><button class="pv" data-dialog="booking-dialog">REQUEST A CALL</button><button class="final-contact" data-panel="contact">SEND CORY A MESSAGE</button></div><p class="final-note fx">A real conversation. A clear next step.</p></div><div class="fcta fx"><button class="solid" data-dialog="search-dialog">FIND YOUR HOME</button><button class="ghost" data-panel="about">MEET CORY</button></div></section>
+ <div class="tour-status" id="tour-status" role="status">PREPARING THE CAMERA JOURNEY</div>
+</main>
+<button class="round" id="chat-toggle" type="button" aria-label="Open Cory AI assistant" aria-expanded="false" aria-controls="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-8 8H5l-3 2V12a9 9 0 0 1 18-.5Z"/><path d="M7 10h8M7 14h5"/></svg></button>
+<div id="scroller" aria-hidden="true"></div>
+<dialog class="site-dialog" id="site-dialog" aria-label="About Cory, services and contact"><div class="panel-brandbar" aria-hidden="true"><span>CLOSE WITH CORY</span><small>PERSONAL REAL ESTATE · CENTRAL FLORIDA</small></div><button class="panel-close" data-close aria-label="Close and return to the tour">×</button><div class="content-site" id="site-content">__SITE_CONTENT__</div></dialog>
+<dialog id="menu-dialog" aria-labelledby="menu-title"><div class="dialog-content"><button class="close-dialog" data-close aria-label="Close menu">×</button><div class="eyebrow">Close With Cory</div><h2 id="menu-title">Your next move.</h2><nav class="menu-items" aria-label="Explore the website"><button data-panel="about">Meet Cory</button><button data-panel="services">Buying &amp; selling</button><button data-panel="communities">Central Florida communities</button><button data-dialog="search-dialog">Find a home</button><button data-panel="contact">Let’s connect</button><button id="menu-guide">Ask the website guide</button><a href="tel:+14077447370">(407) 744-7370</a></nav></div></dialog>
+__EXISTING_DIALOGS__

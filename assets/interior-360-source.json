@@ -1,0 +1,10 @@
+{
+  "title": "Glasshouse Interior",
+  "author": "Dario Barresi",
+  "source": "https://polyhaven.com/a/glasshouse_interior",
+  "download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/glasshouse_interior.jpg",
+  "license": "CC0",
+  "usage": "Illustrative spherical interior panorama, not a Cory listing",
+  "local": "assets/interior-360.webp",
+  "projection": "equirectangular 360x180 degrees, 4096x2048"
+}

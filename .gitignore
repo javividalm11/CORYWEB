@@ -1,0 +1,17 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+.qa/browser-profile/
+dist/
+
+# Local secrets, generated outputs and design history
+.dev.vars.*
+!.dev.vars.example
+.qa/
+previews/
+versions/
+/index.html
+/index.source.html
+/src/skyline.html
+/assets/glasshouse-interior-original.jpg

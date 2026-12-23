@@ -1,0 +1,6 @@
+Tool: built-in image generation.
+Output: assets/florida-hero.webp (WebP conversion of the original PNG).
+Original: C:\Users\Javi0\.codex\generated_images\01a1c627-3fe1-7302-bc8b-01c032dc8cab\exec-9786cea8-4f18-4983-92a8-2f2237f7c4bf.png
+
+Prompt:
+Create a photorealistic architectural editorial photograph for a Central Florida REALTOR website hero. Very wide landscape 16:9 composition. A refined, believable contemporary Florida lakefront home with cream stucco, warm timber soffits, large glass doors, a low horizontal roofline, lush palms and native subtropical planting, a tranquil rectangular swimming pool and lake beyond, warm interior light, late golden-hour sky. Elevated eye-level looking diagonally across the pool at the house. Home occupies middle and right of image, sky and shadowed palms leave breathing room on upper left for separately overlaid white typography. Subtle analog architectural magazine photography, beautiful light, quiet confidence, natural muted sage and blue-green, realistic materials, not a gigantic mansion or fantasy hotel. No people, no cars, no text, no logo, no watermark, no mountains. This is an illustrative concept home, not an actual listing.

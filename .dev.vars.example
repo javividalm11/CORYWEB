@@ -1,0 +1,4 @@
+# Add your Gemini API key here. This file is server-only.
+GEMINI_API_KEY=""
+# Optional model override (default already configured):
+# GEMINI_MODEL="gemini-3.5-flash-lite"
